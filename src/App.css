@@ -1,0 +1,102 @@
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Contenedor compartido para ancho consistente entre Navbar y Home */
+.site-container {
+  /* Contenedor con padding lateral para crear margen visual dentro de elementos full-width */
+  width: 100%;
+  margin: 0;
+  padding: 0 16px; /* margen lateral solicitado */
+  box-sizing: border-box;
+  max-width: none;
+  display: block;
+  
+}
+
+/* Layout de tarjetas en Home */
+.cards-row {
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: stretch;
+  margin: 24px 0;
+}
+.card-pizza {
+  background: #1a1a1a;
+  color: #fff;
+  border-radius: 8px;
+  padding: 12px;
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.5);
+}
+.card-pizza + .card-pizza {
+  margin-left: 0;
+}
+.card-img-wrap {
+  height: 160px;
+  overflow: hidden;
+  border-radius: 6px;
+}
+.card-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.card-body {
+  padding: 12px 4px 0 4px;
+  text-align: left;
+}
+.card-title {
+  margin: 0 0 8px 0;
+}
+.price {
+  margin-top: auto;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .cards-row { flex-direction: column; }
+}
